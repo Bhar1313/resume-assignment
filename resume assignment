@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Resume</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+        <img src="D:\my photo 2.jpg" alt="image here" style="width: 15%; height: auto; border-radius: 200px;">
+</head>
+
+<body style="background-image: linear-gradient(to right, #000 0%,#000 30%, #fff 30%, #fff 0%);">
+    <div id="N K Bharghavan" style="position: relative; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 15px;">
+        <h1 style="color: darkblue;">N K Bharghavan</h1>
+        <i class="fa-solid fa-code" style="color: #fff; position: relative; top: 15px;"></i>
+        <h3 style="color: #fff; position: relative; left: 25px; bottom: 20px;">Full stack developer</h3>
+        <i class="fa-solid fa-location-dot" style="color: #fff;"></i>
+        <address style="color: #fff; position: relative; left: 25px; bottom: 17px;">14/18, Edhothakari sannathi street, Kanchipuram-631501</address><br>
+    </div>
+    <div id="Contact info"
+        style="position: relative; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 15px; color: #fff;">
+        <h3 style="color: darkblue;">Contact info</h3>
+        <i class="fa-solid fa-phone"></i>
+        <div style="position: relative; left: 25px; bottom: 17px;">+91 9940899032</div>
+        <i class="fa-solid fa-envelope"></i>
+        <div style="position: relative; left: 25px; bottom: 17px;">kanchibharghavan@gmail.com</div>
+        <i class="fa-brands fa-linkedin-in"></i>
+        <div style="position: relative; left: 25px; bottom: 17px;">www.linkedin.com/me</div>
+    </div>
+    <div id="Education"
+        style="position: relative; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; color: #fff;">
+        <h3 style="color: darkblue;">Education</h3>
+        <h5>A M Jain college,Chennai-B.Sc computer science</h5>
+        <h6>Jul 2015-Apr 2019</h6>
+        <h5>University of madras,Chennai-MBA Human Resource</h5>
+        <h6>Aug 2021-Jun 2023</h6><br>
+    </div>
+    <div id="Experience"
+        style="position: relative; left: 420px; bottom:350px ; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; box-sizing: border-box; border-radius: 10px;">
+        <h3 style="color: darkblue;">Experience</h3>
+        <h5>AGS Health,Chennai-Trainee,Admin</h5>
+        <h6>14th OCt to 20th May,2020</h6>
+        <ol type="A">
+            <li>Learning all admin techniques</li>
+            <li>Learning all admin sectors also</li>
+        </ol><br>
+        <h5>HDFC Bank Ltd, Kanchipuram-Sales officer,Gold Loan</h5>
+        <h6>19th Apr to 1st Aug 2021 </h6>
+        <ol type="I">
+            <li>Day to day reach the sales targets</li>
+            <li>learning sales techniques</li>
+        </ol><br>
+    </div>
+    <div id="Language"
+        style="position: relative; bottom: 380px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; box-sizing: border-box; border-radius: 10px; color: #fff;">
+        <h3 style="color: darkblue;">Language</h3>
+        <div>English</div>
+        <div>Tamil</div><br>
+    </div>
+    <div id="Professional Skills"
+        style="position: relative;left: 420px; bottom: 470px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 15px; line-height: 10px;">
+        <h3 style="color: darkblue;">Professional Skills</h3>
+        <ol type="1">
+            <li>HTML</li><br>
+            <li>CSS</li><br>
+            <li>JS</li><br>
+        </ol>
+    </div>
+    <div id="Interest"
+        style="position: relative; bottom: 455px; font-size: 15px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; line-height: 20px; color: #fff;">
+        <h3 style="color: darkblue;">Interest</h3>
+        <ol type="A">
+            <i class="fa-solid fa-book-open"></i>
+            <li style="position: relative; left: 40px; bottom: 20px;" >Reading books</li>
+            <i class="fa-solid fa-pen"></i>
+            <li style="position: relative; left: 40px; bottom: 20px;">Writing tamil poems and articles</li>
+            <i class="fa-brands fa-wpexplorer"></i>
+            <li style="position: relative; left: 40px; bottom: 20px;">Exploring more things</li>
+            <i class="fa-solid fa-tv"></i>
+            <li style="position: relative; left: 40px; bottom: 20px;">Watching TV</li>
+        </ol>
+    </div>
+</body>
+
+</html>
